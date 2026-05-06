@@ -1,0 +1,20 @@
+{
+  "name": "boltrpc-ethers-starter",
+  "version": "1.0.0",
+  "description": "Quickstart for connecting ethers.js to BoltRPC RPC endpoints",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "ethers": "^6.13.0"
+  },
+  "license": "MIT",
+  "homepage": "https://boltrpc.io",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BoltRPC/boltrpc-ethers-starter"
+  }
+}
